@@ -4,7 +4,7 @@ H9DMML Data Mining & Machine Learning coursework. The two studies apply CRISP-DM
 
 | Notebook | Research focus | Input file |
 | --- | --- | --- |
-| [Hotel booking demand](Hotel%20booking%20demand.ipynb) | Compare cancellation risk scores on later bookings, check whether historical patterns persist, and evaluate the workload of a booking review rule. | `hotel_bookings.csv` |
+| [Hotel booking demand](Hotel%Demand.ipynb) | Compare cancellation risk scores on later bookings, check whether historical patterns persist, and evaluate the workload of a booking review rule. | `hotel_bookings.csv` |
 | [Trip Advisor Hotel Reviews](Trip%20Advisor%20Hotel%20Reviews.ipynb) | Predict three sentiment classes derived from star ratings, compare text representations and classifiers, and explain individual predictions with SHAP. | `tripadvisor_hotel_reviews.csv` |
 
 ## Data sources and attribution
