@@ -7,31 +7,6 @@ H9DMML Data Mining & Machine Learning coursework. The two studies apply CRISP-DM
 | [Hotel booking demand](Hotel%20booking%20demand.ipynb) | Compare cancellation risk scores on later bookings, check whether historical patterns persist, and evaluate the workload of a booking review rule. | `hotel_bookings.csv` |
 | [Trip Advisor Hotel Reviews](Trip%20Advisor%20Hotel%20Reviews.ipynb) | Predict three sentiment classes derived from star ratings, compare text representations and classifiers, and explain individual predictions with SHAP. | `tripadvisor_hotel_reviews.csv` |
 
-## Setup
-
-Use Python 3.12. Run these commands from the repository root, where both notebooks and CSV files are located.
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m jupyter lab
-```
-
-On macOS or Linux, replace `.\.venv\Scripts\python.exe` with `./.venv/bin/python`.
-
-## Run the notebooks
-
-Open each notebook with the Python kernel from the environment above and choose **Restart Kernel and Run All Cells**. Start in the repository root so relative CSV paths resolve. The notebooks run independently. Model searches may take several minutes.
-
-To execute from PowerShell and keep the committed notebooks intact, run both commands from the repository root.
-
-```powershell
-.\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --ExecutePreprocessor.timeout=900 --output-dir=run-output 'Hotel booking demand.ipynb'
-.\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --ExecutePreprocessor.timeout=900 --output-dir=run-output 'Trip Advisor Hotel Reviews.ipynb'
-```
-
-Start with each notebook’s summary, then review the evaluation and explainability sections for results, error analysis, and limitations.
-
 ## Data sources and attribution
 
 - `hotel_bookings.csv` contains 119,390 bookings and 32 columns. It combines the resort (H1) and city hotel (H2) data and adds a hotel-type column. Original data article by Nuno Antonio, Ana de Almeida, and Luís Nunes, *Hotel booking demand datasets*, *Data in Brief*, 22, 2019. [Original article and supplementary data](https://doi.org/10.1016/j.dib.2018.11.126) · [CSV distribution](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
